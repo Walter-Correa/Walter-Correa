@@ -53,6 +53,11 @@
       <td align="center">Audio streaming system and utilities for SA-MP and open.mp.</td>
       <td align="center"><img src="https://img.shields.io/github/stars/Walter-Correa/SampAudioStream?style=flat-square&color=F0A630" alt="Stars" /></td>
     </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/Walter-Correa/SampVoice-Plus"><strong>SampVoice-Plus</strong></a></td>
+      <td align="center">Voice chat plugin and client for SA-MP and open.mp, compatible with legacy SampVoice clients.</td>
+      <td align="center"><img src="https://img.shields.io/github/stars/Walter-Correa/SampVoice-Plus?style=flat-square&color=F0A630" alt="Stars" /></td>
+    </tr>
   </table>
 </div>
 
