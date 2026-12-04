@@ -20,7 +20,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=Walter-Correa&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true
+          options: username=Walter-Correa&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true
           path: output/stats.svg
           token: ${{ secrets.PAT_STATS }}
 
