@@ -1,0 +1,44 @@
+name: Update GitHub Stats
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Criar pasta temporária
+        run: mkdir -p output
+
+      - name: Gerar card GitHub Stats
+        uses: stats-organization/github-readme-stats-action@v1
+        with:
+          card: stats
+          options: username=Walter-Correa&show_icons=true&theme=tokyonight&hide_border=true
+          path: output/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Gerar card Top Languages
+        uses: stats-organization/github-readme-stats-action@v1
+        with:
+          card: top-langs
+          options: username=Walter-Correa&layout=compact&theme=tokyonight&hide_border=true
+          path: output/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publicar SVGs na branch stats
+        run: |
+          cd output
+          git init
+          git checkout -b stats
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats.svg top-langs.svg
+          git commit -m "chore: atualizar cards do GitHub Stats"
+          git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" stats
