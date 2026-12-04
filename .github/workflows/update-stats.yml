@@ -22,7 +22,7 @@ jobs:
           card: stats
           options: username=Walter-Correa&show_icons=true&theme=tokyonight&hide_border=true
           path: output/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PAT_STATS }}
 
       - name: Gerar card Top Languages
         uses: stats-organization/github-readme-stats-action@v1
@@ -30,7 +30,7 @@ jobs:
           card: top-langs
           options: username=Walter-Correa&layout=compact&theme=tokyonight&hide_border=true
           path: output/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PAT_STATS }}
 
       - name: Publicar SVGs na branch stats
         run: |
