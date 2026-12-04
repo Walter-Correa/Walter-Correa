@@ -74,8 +74,8 @@
 
 <h2 align="center">📊 GitHub stats</h2>
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Walter-Correa&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Walter-Correa&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://raw.githubusercontent.com/Walter-Correa/Walter-Correa/stats/stats.svg" alt="GitHub Stats" />
+  <img height="165" src="https://raw.githubusercontent.com/Walter-Correa/Walter-Correa/stats/top-langs.svg" alt="Top Languages" />
 </div>
 
 ---
