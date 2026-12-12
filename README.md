@@ -58,6 +58,11 @@
       <td align="center">Voice chat plugin and client for SA-MP and open.mp, compatible with legacy SampVoice clients.</td>
       <td align="center"><img src="https://img.shields.io/github/stars/Walter-Correa/SampVoice-Plus?style=flat-square&color=F0A630" alt="Stars" /></td>
     </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/Walter-Correa/SA-MP-MySQL-Plus"><strong>SA-MP-MySQL-Plus</strong></a></td>
+      <td align="center">A C++20 MySQL and MariaDB plugin for SA-MP and open.mp.</td>
+      <td align="center"><img src="https://img.shields.io/github/stars/Walter-Correa/SA-MP-MySQL-Plus?style=flat-square&color=F0A630" alt="Stars" /></td>
+    </tr>
   </table>
 </div>
 
